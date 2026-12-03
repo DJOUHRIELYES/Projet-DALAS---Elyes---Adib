@@ -1,0 +1,16 @@
+base,approche,nb_colonnes,colonnes,R2,RMSE,MAE,MAPE
+bd1,Approche 1 (sélection),5,"kilometrage, puissance_hp, cylindree_l, age, marque",0.7968078821823117,13990.55377664898,6986.430874657221,20.22252498645236
+bd1,Approche 2 (fixée),6,"marque, age, kilometrage, carburant, transmission, cylindree_l",0.7406430889817134,15806.306140972672,8286.679586766508,23.933768895105114
+bd1,Toutes les colonnes,10,"marque, modele, age, kilometrage, carburant, transmission, cylindree_l, puissance_hp, accident, titre_propre",0.8033508155909618,13763.457669003448,6945.495463385085,19.941038653029143
+bd2,Approche 1 (sélection),5,"age, kilometrage, cylindree_l, carburant, transmission",0.9958843584267125,189.27491250730378,149.53076828524252,1.8644917635871519
+bd2,Approche 2 (fixée),6,"marque, age, kilometrage, carburant, transmission, cylindree_l",0.9958418255382772,190.25042461690245,149.6933352846299,1.858732573307064
+bd2,Toutes les colonnes,9,"marque, modele, age, kilometrage, carburant, transmission, cylindree_l, portes, nb_proprietaires",0.9958416891874707,190.25354384463117,150.02585388075502,1.8700147448977311
+bd3,Approche 1 (sélection),3,"age, modele, transmission",0.8838512509849958,982.345505563886,777.0753408328442,14.916410622717418
+bd3,Approche 2 (fixée),4,"age, kilometrage, carburant, transmission",0.7102098706876625,1551.6679455595968,1168.3869867069463,20.491199241411362
+bd3,Toutes les colonnes,5,"modele, age, kilometrage, carburant, transmission",0.8717674260047801,1032.181745520463,774.7430372017368,14.68220589710982
+bd4,Approche 1 (sélection),6,"modele, age, cylindree_l, kilometrage, mpg, marque",0.9378399251887596,2549.286823682462,1667.7955435701965,8.740307773030672
+bd4,Approche 2 (fixée),6,"marque, age, kilometrage, carburant, transmission, cylindree_l",0.8851303874316518,3465.496903859308,2263.630716148289,11.764680866610295
+bd4,Toutes les colonnes,9,"marque, modele, age, kilometrage, carburant, transmission, cylindree_l, taxe, mpg",0.9425686063641587,2450.4035588932934,1580.0203581485368,8.30388187176527
+bd_merged,Approche 1 (sélection),6,"age, modele, cylindree_l, source, kilometrage, transmission",0.849235124752886,4714.582145610497,2031.0799498262477,10.259827531001603
+bd_merged,Approche 2 (fixée),6,"marque, age, kilometrage, carburant, transmission, cylindree_l",0.8409485104680645,4842.414832475182,2574.3430577574723,13.296364481335704
+bd_merged,Toutes les colonnes,8,"marque, modele, age, kilometrage, carburant, transmission, cylindree_l, source",0.8851207038361261,4115.418484371773,1890.6216058658413,9.485068122081955
