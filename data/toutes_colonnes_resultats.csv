@@ -1,0 +1,9 @@
+base,version,nb_colonnes,colonnes,nb_lignes,R2,RMSE,MAE,MAPE
+bd1,toutes les colonnes d'origine,11.0,"brand, model, model_year, milage, fuel_type, engine, transmission, ext_col, int_col, accident, clean_title",3943.0,0.6312050992443228,19103.689548015085,10673.41801434932,32.17198261555207
+bd2,toutes les colonnes d'origine,9.0,"Brand, Model, Year, Engine_Size, Fuel_Type, Transmission, Mileage, Doors, Owner_Count",9684.0,0.9977391568248837,139.6448475488933,108.39206343020939,1.3629910126142069
+bd3,toutes les colonnes d'origine,5.0,"Year, kms Driven, Fuel Type, Suspension, Car Model",962.0,0.716320820777943,1574.0792822675546,1142.6451795526732,20.767835532064225
+bd4,toutes les colonnes d'origine,9.0,"model, year, transmission, mileage, fuelType, tax, mpg, engineSize, Manufacturer",96680.0,0.9638208877054227,1976.3448245838392,1280.389961201997,6.73793653839961
+bd1,colonnes choisies et transformées (notebook 03),,,,0.8116735370176309,13469.055784950771,6839.016582800972,19.747252176978154
+bd2,colonnes choisies et transformées (notebook 03),,,,0.9976501435252249,143.0193993960407,112.4074521603216,1.3981624263972197
+bd3,colonnes choisies et transformées (notebook 03),,,,0.8762631121741606,1013.9267675616092,774.1878143760313,14.656900072480289
+bd4,colonnes choisies et transformées (notebook 03),,,,0.9630988553361352,1964.1871073574544,1275.8476468390436,6.783516520835112
