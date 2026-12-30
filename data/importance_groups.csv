@@ -1,0 +1,24 @@
+dataset,group,columns,importance,std
+bd1,wear,"age, mileage_km",0.9422156039747712,0.04882630897244313
+bd1,identity,"brand, model",0.1132421222370936,0.0036029818334843955
+bd1,technical,"fuel, transmission, engine_l, power_hp",0.39234859083169943,0.015146184188084645
+bd1,history,"accident, clean_title",0.00025133964530925644,0.0005392764950152015
+bd1,identity + technical,"brand, model, fuel, transmission, engine_l, power_hp",0.5513329311735707,0.0250078954910579
+bd2,wear,"age, mileage_km",1.6765362520779958,0.008703438454784246
+bd2,identity,"brand, model",2.470145538326918e-05,9.276803555731361e-06
+bd2,technical,"fuel, transmission, engine_l, doors",0.5692615148989166,0.011528316888241647
+bd2,history,owners,1.5294226807172073e-05,9.080250098651303e-06
+bd2,identity + technical,"brand, model, fuel, transmission, engine_l, doors",0.5692698087037046,0.011564528409640727
+bd3,wear,"age, mileage_km",1.5428820520501911,0.2219800510148801
+bd3,identity,model,0.15254885032631046,0.010127050890458929
+bd3,technical,"fuel, transmission",0.04881575260566877,0.00519845170299447
+bd3,identity + technical,"model, fuel, transmission",0.21632757541631134,0.023461780672514653
+bd4,wear,"age, mileage_km",0.6092879129026645,0.00836339496182713
+bd4,identity,"brand, model",0.24564176595106363,0.002475053341028125
+bd4,technical,"fuel, transmission, engine_l, tax, mpg",0.5835437318478249,0.004486741566534924
+bd4,identity + technical,"brand, model, fuel, transmission, engine_l, tax, mpg",1.1928147660057646,0.009799985457351676
+bd_merged,wear,"age, mileage_km",0.7104125272675821,0.013037028624770521
+bd_merged,identity,"brand, model",0.24747446230862336,0.0026889502437096907
+bd_merged,technical,"fuel, transmission, engine_l",0.5552884299828957,0.00838206916321316
+bd_merged,country,source,0.022471819192497255,0.0012158639827006786
+bd_merged,identity + technical,"brand, model, fuel, transmission, engine_l",1.1277601776066424,0.008062234127147395

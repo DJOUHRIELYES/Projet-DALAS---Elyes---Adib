@@ -1,0 +1,49 @@
+check,dataset,value
+IQR on the raw price: cheap cars removed,bd1,0.0
+IQR on the raw price: expensive cars removed,bd1,244.0
+IQR on the log price: cheap cars removed,bd1,17.0
+IQR on the log price: expensive cars removed,bd1,49.0
+IQR on the raw price: cheap cars removed,bd4,0.0
+IQR on the raw price: expensive cars removed,bd4,3825.0
+IQR on the log price: cheap cars removed,bd4,660.0
+IQR on the log price: expensive cars removed,bd4,371.0
+cars without power (%),bd1,19.5989
+"median price, power missing (euros)",bd1,37286.22
+"median price, power known (euros)",bd1,25760.0
+electric cars,bd1,168.0
+accident unknown (cars),bd1,112.0
+title unknown (cars),bd1,582.0
+full_model: different values,bd1,1858.0
+full_model: values seen 20 times or more in training,bd1,2.0
+full_model: training cars covered by these values (%),bd1,1.4026
+model: different values,bd1,514.0
+model: values seen 20 times or more in training,bd1,29.0
+model: training cars covered by these values (%),bd1,33.4715
+model: different values,bd4,185.0
+model: values seen 20 times or more in training,bd4,139.0
+model: training cars covered by these values (%),bd4,99.628
+columns after encoding,bd1,80.0
+early stopping active (1 = yes),bd1,0.0
+iterations done,bd1,500.0
+columns after encoding,bd2,52.0
+early stopping active (1 = yes),bd2,0.0
+iterations done,bd2,500.0
+columns after encoding,bd3,13.0
+early stopping active (1 = yes),bd3,0.0
+iterations done,bd3,200.0
+columns after encoding,bd4,163.0
+early stopping active (1 = yes),bd4,1.0
+iterations done,bd4,500.0
+columns after encoding,bd_merged,223.0
+early stopping active (1 = yes),bd_merged,1.0
+iterations done,bd_merged,500.0
+gain in R2 (log) from 200 to 500 iterations,bd1,0.0023
+gain in R2 (log) from 200 to 500 iterations,bd4,0.002
+total predicted price against total real price (%),bd1,-1.8118
+total predicted price against total real price (%),bd4,-0.5134
+total predicted price against total real price (%),bd3,-4.7269
+"test cars above 80,000 euros (%)",bd1,7.4813
+"squared error due to cars above 80,000 euros (%)",bd1,70.3942
+test cars with a twin in training (%),bd4,8.9441
+R2 in euros on all test cars,bd4,0.9635
+R2 in euros without the twins,bd4,0.9638

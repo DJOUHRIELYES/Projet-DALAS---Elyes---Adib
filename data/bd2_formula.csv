@@ -1,0 +1,4 @@
+model,R2,MAE
+Linear regression on the price,0.9999999903969242,0.2500729753700077
+Linear regression on the log price,0.9393653814246677,485.22552496611115
+Gradient Boosting on the log price,0.9978054105071641,109.26191879074702

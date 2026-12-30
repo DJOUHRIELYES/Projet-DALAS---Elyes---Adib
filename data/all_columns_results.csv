@@ -1,0 +1,9 @@
+dataset,version,n_columns,columns,n_rows,R2,RMSE,MAE,MAPE,R2_log
+bd1,all original columns,11,"brand, model, model_year, milage, fuel_type, engine, transmission, ext_col, int_col, accident, clean_title",3939,0.6237414161630763,19441.100764774434,10493.119431041256,29.725298611780186,0.7551761636607693
+bd2,all original columns,9,"Brand, Model, Year, Engine_Size, Fuel_Type, Transmission, Mileage, Doors, Owner_Count",9684,0.9978054834975151,138.2113493114437,109.26304714850998,1.3416595842372858,0.9974240300313835
+bd3,all original columns,5,"Year, kms Driven, Fuel Type, Suspension, Car Model",960,0.6866105980923563,1791.6563593583983,1196.2455088913662,19.85810918263458,0.7707897470183195
+bd4,all original columns,9,"model, year, transmission, mileage, fuelType, tax, mpg, engineSize, Manufacturer",96677,0.9633439156574957,1976.4840875045754,1264.7606365052407,6.721202509867777,0.9674378237410339
+bd1,chosen and transformed columns (notebook 03),10,"brand, model, age, mileage_km, fuel, transmission, engine_l, power_hp, accident, clean_title",3939,0.8500865873692627,12271.506683624257,6245.488683982462,18.623740705152443,0.892668828368169
+bd2,chosen and transformed columns (notebook 03),9,"brand, model, age, mileage_km, fuel, transmission, engine_l, doors, owners",9684,0.997805410507164,138.21364777012647,109.26191879074702,1.341616333472257,0.997423899657648
+bd3,chosen and transformed columns (notebook 03),5,"model, age, mileage_km, fuel, transmission",960,0.841576146964202,1273.8633664129247,909.2746728804574,16.41705932307996,0.8422233390839583
+bd4,chosen and transformed columns (notebook 03),9,"brand, model, age, mileage_km, fuel, transmission, engine_l, tax, mpg",96677,0.9634762931504186,1972.911983992935,1265.7224081885315,6.7301052339342045,0.9672951424741634

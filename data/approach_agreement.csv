@@ -1,0 +1,6 @@
+dataset,common,only_approach1,only_approach2,R2_approach1,R2_approach2,R2_log_approach1,R2_log_approach2
+bd1,"mileage_km, engine_l, age, brand",power_hp,"model, fuel, transmission",0.8207072244101774,0.790439811649188,0.8808620853633093,0.8651429360899623
+bd2,"age, mileage_km, engine_l, fuel, transmission",,"brand, model",0.9958843584267125,0.9958632126991025,0.9948420679196943,0.9948902470157458
+bd3,"age, model, transmission",,"mileage_km, fuel",0.8626342657251641,0.8306301028792652,0.8542790461490946,0.8339054066390943
+bd4,"model, age, engine_l, mileage_km, brand",mpg,"fuel, transmission",0.9419807845676855,0.9394484840447529,0.9501538125177802,0.9495791520770606
+bd_merged,"model, age, engine_l, brand, mileage_km, transmission",,"fuel, source",0.8801468446747567,0.8846944782775038,0.9375003707105876,0.9409264990792726
